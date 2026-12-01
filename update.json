@@ -1,14 +1,14 @@
 {
-  "version": "1.4.3",
+  "version": "1.4.4",
   "minNative": "1.4.0",
   "minNativeAndroid": "1.4.2",
   "minNativeIos": "1.4.0",
-  "name": "Mossgrove v1.4.3",
-  "notes": "## What's new in Mossgrove 1.4.3\n\n- **Windows app:** fixed a start-up problem where the game window could stay blank on some PCs (for example with certain antivirus or VPN software).\n- Behind the scenes: faster, more reliable builds.\n",
-  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.3/mossgrove-web-1.4.3.zip",
-  "checksum": "0860914c1976bc3b2e35e014058ffcab6e78dc5b6f67914398015e069a8d722b",
-  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.3/mossgrove-v1.4.3.apk",
-  "androidSha256": "798956dc22e439741834c716dfaea77a66f4ef567d3b726d8d33aa8ba804bd3b",
-  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.3",
-  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.3"
+  "name": "Mossgrove v1.4.4",
+  "notes": "## What's new in Mossgrove 1.4.4\n\n- **Cloud saves:** fixed \"Permission denied\" when restoring your farm from the cloud.\n- Fixed the title screen staying on top of your farm after signing in with Google and loading your cloud farm.\n- Direct download links: the Android, iPhone and Windows buttons on the download page now download the file right away.\n",
+  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.4/mossgrove-web-1.4.4.zip",
+  "checksum": "448fb96bb280c0d3417b3cde2aeb6882a7490cdabedceff17b3692fa83782198",
+  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.4/mossgrove-v1.4.4.apk",
+  "androidSha256": "d56a22b96fc08a2fa5d0a92e96a88911d05c5694751a29c0653f3aa3af7a3ff5",
+  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.4",
+  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.4"
 }
