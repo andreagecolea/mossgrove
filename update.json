@@ -1,14 +1,14 @@
 {
-  "version": "1.4.1",
+  "version": "1.4.2",
   "minNative": "1.4.0",
-  "minNativeAndroid": "1.4.1",
+  "minNativeAndroid": "1.4.2",
   "minNativeIos": "1.4.0",
-  "name": "Mossgrove v1.4.1",
-  "notes": "## What's new in Mossgrove 1.4.1\n\n- **Updates now install inside the game.**\n  - **Android:** tap **Update now** and the new version downloads right in the game with a progress bar, then Android asks you to confirm. No browser needed. The first time, Android asks you to allow \"Install unknown apps\" for Mossgrove (a one-time switch).\n  - **iPhone and Android:** most updates (new content, features and fixes) download quietly in the background and apply when you restart the game.\n- Small fixes and polish.\n",
-  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.1/mossgrove-web-1.4.1.zip",
-  "checksum": "d83d89f8cc64541a906a36e97790a60d2cf2c1d5b797cf78189273e51b2cdd12",
-  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.1/mossgrove-v1.4.1.apk",
-  "androidSha256": "27a038d510e7b33e186fcd4507c56193f9f66ddf106809d9aab7909fc16fa684",
-  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.1",
-  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.1"
+  "name": "Mossgrove v1.4.2",
+  "notes": "## What's new in Mossgrove 1.4.2\n\n- **New Google sign-in:** tap **Sign in with Google** and Google opens in your browser. Pick your account and you come straight back to the game, signed in. It works the same on Android, iPhone and Windows.\n- **Automatic cloud backup while you play:** your farm now backs up every few minutes whenever something changes, not just at night. If you sign in on a new device and your account has a newer farm, the game offers to load it.\n- Android installs this update right inside the game.\n",
+  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.2/mossgrove-web-1.4.2.zip",
+  "checksum": "e6734221be2c87542b780ef84cb006e7ae348e4ddecbaaf2521b47d81a67c550",
+  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.2/mossgrove-v1.4.2.apk",
+  "androidSha256": "b1e976b84ffbb1e3db8987ba67c6e0aa52ed767227c0a0244505ed513fc45dea",
+  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.2",
+  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.2"
 }
