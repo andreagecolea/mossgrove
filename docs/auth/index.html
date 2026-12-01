@@ -34,6 +34,11 @@
       var scheme = platform === 'ios' ? 'com.googleusercontent.apps.351998870484-klr7i5suckkg92upt4je3r89eu8eaqm9' : 'com.mossgrove.game';
       var t = document.getElementById('t'), m = document.getElementById('m'), go = document.getElementById('go');
       if (!platform) { t.textContent = 'Mossgrove'; m.textContent = 'Start Google sign-in from inside the Mossgrove app.'; return; }
+      if (platform === 'web') { // the web version lives on this same site: leave the result for it and go back
+        if (token) localStorage.setItem('mossgrove.gtoken', token);
+        location.replace(localStorage.getItem('mossgrove.return') || '../play/');
+        return;
+      }
       var link = scheme + '://login-callback?' + (token ? 'id_token=' + encodeURIComponent(token) : 'error=' + encodeURIComponent(err || 'cancelled'));
       if (!token) { t.textContent = 'Sign-in was cancelled'; m.textContent = 'Go back to Mossgrove to try again.'; }
       go.href = link; go.hidden = false;
