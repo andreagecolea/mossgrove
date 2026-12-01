@@ -7,8 +7,10 @@ Grow crops, befriend your neighbours, celebrate the seasons, and bring back the 
 
 <img src="docs/images/preview.webp" alt="Mossgrove gameplay preview" width="720">
 
-| [**⬇ Android (APK)**](https://github.com/andreagecolea/mossgrove/releases/latest) | [**⬇ iPhone (IPA)**](https://github.com/andreagecolea/mossgrove/releases/latest) | [**🪟 Windows / PC: play & install**](https://andreagecolea.github.io/mossgrove/play/) |
+| [**⬇ Android (APK)**](https://github.com/andreagecolea/mossgrove/releases/latest/download/Mossgrove.apk) | [**⬇ iPhone (IPA)**](https://github.com/andreagecolea/mossgrove/releases/latest/download/Mossgrove.ipa) | [**⬇ Windows (.exe)**](https://github.com/andreagecolea/mossgrove/releases/latest/download/Mossgrove-Setup.exe) |
 |:---:|:---:|:---:|
+
+<sub>Clicking a button downloads the newest version straight away. · [🌐 Play in the browser / install the web app](https://andreagecolea.github.io/mossgrove/play/) · [All files](https://github.com/andreagecolea/mossgrove/releases/latest)</sub>
 
 </div>
 
@@ -62,7 +64,7 @@ Now Rowan has left her overgrown farm to **you**. With Lumen, a tiny spirit who 
 ## 📲 How to install
 
 ### 🤖 Android
-1. Open the [**latest release**](https://github.com/andreagecolea/mossgrove/releases/latest) on your phone and tap **`mossgrove-vX.Y.Z.apk`** to download it.
+1. On your phone, tap **[⬇ Download Mossgrove.apk](https://github.com/andreagecolea/mossgrove/releases/latest/download/Mossgrove.apk)**. The download starts right away.
 2. Open the downloaded file. If Android asks, allow **"Install unknown apps"** for your browser or file manager.
 3. Tap **Install**, then **Open**. 🌱
 
@@ -72,7 +74,7 @@ Now Rowan has left her overgrown farm to **you**. With Lumen, a tiny spirit who 
 > **From 1.3.0 onwards,** updates install over the old version automatically.
 
 ### 🍎 iPhone / iPad
-1. On a computer, download **`Mossgrove-vX.Y.Z-unsigned.ipa`** from the [latest release](https://github.com/andreagecolea/mossgrove/releases/latest).
+1. On a computer, click **[⬇ Download Mossgrove.ipa](https://github.com/andreagecolea/mossgrove/releases/latest/download/Mossgrove.ipa)**. The download starts right away.
 2. Install [**Sideloadly**](https://sideloadly.io) (Windows/Mac) and connect your iPhone with a cable.
 3. Drag the `.ipa` into Sideloadly, enter your Apple ID, and click **Start**.
 4. On the iPhone: **Settings → General → VPN & Device Management** → tap your Apple ID → **Trust**.
@@ -88,7 +90,7 @@ With a free Apple ID, refresh it with Sideloadly every 7 days. Your farm is kept
 **About the `.exe`:**
 * Windows 11's **Smart App Control** blocks every app that isn't signed with a paid code-signing certificate, and Mossgrove's `.exe` isn't signed yet. If you see *"Smart App Control blocked an app that may be unsafe"*, use the web app above instead. It's the same game with the same cloud saves.
 * If your PC doesn't have Smart App Control turned on, the `.exe` still works:
-  1. Download `Mossgrove-Setup-X.Y.Z.exe` from the [latest release](https://github.com/andreagecolea/mossgrove/releases/latest).
+  1. Click **[⬇ Download Mossgrove-Setup.exe](https://github.com/andreagecolea/mossgrove/releases/latest/download/Mossgrove-Setup.exe)** (or the [portable version](https://github.com/andreagecolea/mossgrove/releases/latest/download/Mossgrove-Portable.exe), no install needed). The download starts right away.
   2. If SmartScreen appears, click **More info → Run anyway**.
 
 ---
