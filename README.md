@@ -7,7 +7,7 @@ Grow crops, befriend your neighbours, celebrate the seasons, and bring back the 
 
 <img src="docs/images/preview.webp" alt="Mossgrove gameplay preview" width="720">
 
-| [**⬇ Android (APK)**](https://github.com/andreagecolea/mossgrove/releases/latest) | [**⬇ iPhone (IPA)**](https://github.com/andreagecolea/mossgrove/releases/latest) | [**⬇ Windows (.exe)**](https://github.com/andreagecolea/mossgrove/releases/latest) |
+| [**⬇ Android (APK)**](https://github.com/andreagecolea/mossgrove/releases/latest) | [**⬇ iPhone (IPA)**](https://github.com/andreagecolea/mossgrove/releases/latest) | [**🪟 Windows / PC: play & install**](https://andreagecolea.github.io/mossgrove/play/) |
 |:---:|:---:|:---:|
 
 </div>
@@ -80,16 +80,16 @@ Now Rowan has left her overgrown farm to **you**. With Lumen, a tiny spirit who 
 
 With a free Apple ID, refresh it with Sideloadly every 7 days. Your farm is kept.
 
-### 🪟 Windows 10 / 11
-1. Download **`Mossgrove-Setup-X.Y.Z.exe`** from the [latest release](https://github.com/andreagecolea/mossgrove/releases/latest).
-   * Prefer no install? Get **`Mossgrove-Portable-X.Y.Z.exe`** and just double-click it.
-2. Run it. If Windows shows **"Windows protected your PC"**, click **More info → Run anyway**. The app isn't code-signed yet, which is why Windows asks.
-3. Follow the installer. A **Mossgrove** shortcut appears on your desktop and in the Start menu.
+### 🪟 Windows 10 / 11, Mac, Chromebook (recommended: the web app)
+1. Open **<https://andreagecolea.github.io/mossgrove/play/>** in **Microsoft Edge** or **Google Chrome**.
+2. Click the **Install** icon (⊕) at the right end of the address bar. In Edge it's **⋯ → Apps → Install Mossgrove**.
+3. Mossgrove now has its own window, a desktop / Start menu icon, works **offline**, and always runs the latest version.
 
-The installed Windows version updates itself.
-
-* **Fullscreen:** press **F11**.
-* **Controls:** keyboard and mouse. The cursor turns into your selected tool over the game world.
+**About the `.exe`:**
+* Windows 11's **Smart App Control** blocks every app that isn't signed with a paid code-signing certificate, and Mossgrove's `.exe` isn't signed yet. If you see *"Smart App Control blocked an app that may be unsafe"*, use the web app above instead. It's the same game with the same cloud saves.
+* If your PC doesn't have Smart App Control turned on, the `.exe` still works:
+  1. Download `Mossgrove-Setup-X.Y.Z.exe` from the [latest release](https://github.com/andreagecolea/mossgrove/releases/latest).
+  2. If SmartScreen appears, click **More info → Run anyway**.
 
 ---
 
@@ -167,9 +167,9 @@ The game is played in **landscape**. Turn your phone sideways.
 
 **"App not installed" on Android?** You probably have Mossgrove 1.0–1.2. Copy your save code, uninstall the old version, then install again.
 
-**Windows says "Windows protected your PC"?** Click **More info → Run anyway**. It appears because the app isn't code-signed yet.
+**Windows says "Smart App Control blocked an app"?** Smart App Control blocks unsigned apps with no override. Install the **web app** instead: <https://andreagecolea.github.io/mossgrove/play/> → Install.
 
-**Google sign-in on Windows says the app may not be secure?** Google sometimes blocks sign-in inside desktop apps. Use **email + password** instead; it's the same cloud save.
+**Windows says "Windows protected your PC"?** Click **More info → Run anyway**.
 
 **Is my farm safe if I lose internet?** Yes. The game saves on your device first, every minute and every night.
 
