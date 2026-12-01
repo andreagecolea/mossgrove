@@ -1,11 +1,14 @@
 {
-  "version": "1.4.0",
+  "version": "1.4.1",
   "minNative": "1.4.0",
-  "name": "Mossgrove v1.4.0",
-  "notes": "## What's new in Mossgrove 1.4.0\n\n- **A whole new look:** richer hand-shaded textures, log cabins, log fences, muddy pond banks with lily pads, realistic sun shadows that move through the day, drifting cloud shadows, swaying trees, butterflies, and golden mornings and orange sunsets.\n- **Smoother movement:** the farmer speeds up and slows down naturally, kicks up dust, and the camera glides ahead of you.\n- **Festivals:** Blossom Dance (Spring 13), Firefly Lantern Night (Summer 20), Harvest Fair (Fall 16, enter your best crop!) and Starlight Eve (Winter 24).\n- **Adopt a pet!** A stray puppy or kitten finds your farm on day 2.\n- **Calendar** tab with birthdays and festivals.\n- **Easier fishing:** one tap to cast (auto-aims at water), more time to react, and a bigger, friendlier reel game.\n- **Bedtime works like Stardew:** always wake at 6:00 AM. Sleep before midnight to wake fully rested. Stay up later and you recover less. At 2:00 AM you collapse.\n- **Fixed:** the character could be hidden behind the toolbar in small rooms like the mine entrance on phones.\n- **Google sign-in** now works on Android. Landscape only, with a rotate prompt in portrait.\n- **New: Windows app** with a custom cursor and automatic updates.\n",
-  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.0/mossgrove-web-1.4.0.zip",
-  "checksum": "778b4ba3f4a31b83ad07a10bf7c03f953fa39b34c2cbe63984f0b7e42ee42bd0",
-  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.0/mossgrove-v1.4.0.apk",
-  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.0",
-  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.0"
+  "minNativeAndroid": "1.4.1",
+  "minNativeIos": "1.4.0",
+  "name": "Mossgrove v1.4.1",
+  "notes": "## What's new in Mossgrove 1.4.1\n\n- **Updates now install inside the game.**\n  - **Android:** tap **Update now** and the new version downloads right in the game with a progress bar, then Android asks you to confirm. No browser needed. The first time, Android asks you to allow \"Install unknown apps\" for Mossgrove (a one-time switch).\n  - **iPhone and Android:** most updates (new content, features and fixes) download quietly in the background and apply when you restart the game.\n- Small fixes and polish.\n",
+  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.1/mossgrove-web-1.4.1.zip",
+  "checksum": "d83d89f8cc64541a906a36e97790a60d2cf2c1d5b797cf78189273e51b2cdd12",
+  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.1/mossgrove-v1.4.1.apk",
+  "androidSha256": "27a038d510e7b33e186fcd4507c56193f9f66ddf106809d9aab7909fc16fa684",
+  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.1",
+  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.1"
 }
