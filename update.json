@@ -1,11 +1,11 @@
 {
-  "version": "1.3.0",
-  "minNative": "1.3.0",
-  "name": "Mossgrove v1.3.0",
-  "notes": "## What's new in Mossgrove 1.3.0\n\n- **Automatic updates:** new content now downloads in the background and installs the next time you open the game, on Android and iPhone. No reinstall needed.\n- **Offline-friendly:** a 📴 badge shows when you lose internet. Your farm keeps saving on your phone (every minute and every night), and cloud backups wait and retry by themselves.\n- **Co-op is safer on weak connections:** if the link to the host drops, you're warned, and after 30 seconds you return home with your items saved.\n- **Cloud saves and co-op are switched on.** Sign in from Menu → Online.\n- New players get a story intro and a guided tutorial, and villagers give hints about your current task.\n\n> Coming from 1.0–1.2 on Android? Copy your save code (Menu → Options), uninstall the old app once, then install this version.\n",
-  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.3.0/mossgrove-web-1.3.0.zip",
-  "checksum": "eb41cc84e0a512bfbb705999a3adda60cfdf7e56ef97ae1507f58a2c9a302902",
-  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.3.0/mossgrove-v1.3.0.apk",
-  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.3.0",
-  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.3.0"
+  "version": "1.4.0",
+  "minNative": "1.4.0",
+  "name": "Mossgrove v1.4.0",
+  "notes": "## What's new in Mossgrove 1.4.0\n\n- **A whole new look:** richer hand-shaded textures, log cabins, log fences, muddy pond banks with lily pads, realistic sun shadows that move through the day, drifting cloud shadows, swaying trees, butterflies, and golden mornings and orange sunsets.\n- **Smoother movement:** the farmer speeds up and slows down naturally, kicks up dust, and the camera glides ahead of you.\n- **Festivals:** Blossom Dance (Spring 13), Firefly Lantern Night (Summer 20), Harvest Fair (Fall 16, enter your best crop!) and Starlight Eve (Winter 24).\n- **Adopt a pet!** A stray puppy or kitten finds your farm on day 2.\n- **Calendar** tab with birthdays and festivals.\n- **Easier fishing:** one tap to cast (auto-aims at water), more time to react, and a bigger, friendlier reel game.\n- **Bedtime works like Stardew:** always wake at 6:00 AM. Sleep before midnight to wake fully rested. Stay up later and you recover less. At 2:00 AM you collapse.\n- **Fixed:** the character could be hidden behind the toolbar in small rooms like the mine entrance on phones.\n- **Google sign-in** now works on Android. Landscape only, with a rotate prompt in portrait.\n- **New: Windows app** with a custom cursor and automatic updates.\n",
+  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.0/mossgrove-web-1.4.0.zip",
+  "checksum": "778b4ba3f4a31b83ad07a10bf7c03f953fa39b34c2cbe63984f0b7e42ee42bd0",
+  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.0/mossgrove-v1.4.0.apk",
+  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.0",
+  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.0"
 }

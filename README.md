@@ -3,11 +3,12 @@
 # 🌱 Mossgrove
 
 **A cozy farming life in a valley of animal-folk.**
-Grow crops, befriend your neighbours, explore the mines, and bring back the valley's lost Glow.
+Grow crops, befriend your neighbours, celebrate the seasons, and bring back the valley's lost Glow.
 
-<img src="docs/images/preview.gif" alt="Mossgrove gameplay preview" width="720">
+<img src="docs/images/preview.webp" alt="Mossgrove gameplay preview" width="720">
 
-[**⬇ Download for Android (APK)**](https://github.com/andreagecolea/mossgrove/releases/latest) · [**⬇ Download for iPhone (IPA)**](https://github.com/andreagecolea/mossgrove/releases/latest)
+| [**⬇ Android (APK)**](https://github.com/andreagecolea/mossgrove/releases/latest) | [**⬇ iPhone (IPA)**](https://github.com/andreagecolea/mossgrove/releases/latest) | [**⬇ Windows (.exe)**](https://github.com/andreagecolea/mossgrove/releases/latest) |
+|:---:|:---:|:---:|
 
 </div>
 
@@ -29,28 +30,30 @@ Now Rowan has left her overgrown farm to **you**. With Lumen, a tiny spirit who 
 |---|---|
 | 🌾 **Farm** | Till, plant, water and harvest 18 crops across four seasons. Some crops grow even in winter |
 | 🐔 **Raise animals** | Chickens, cows and sheep. Feed them hay and pet them every day |
-| 🎣 **Fish** | Cast into ponds, rivers and the sea, then reel in 11 kinds of fish |
+| 🐶 **Adopt a pet** | A stray puppy or kitten finds your farm. Name it, pet it, and it follows you everywhere |
+| 🎪 **Festivals** | Blossom Dance, Firefly Lantern Night, Harvest Fair (win prizes for your best crop!) and Starlight Eve |
+| 🎣 **Fish** | Tap to cast, wait for the bite, and reel in 11 kinds of fish |
 | ⛏ **Explore the mines** | Endless cave floors with ore, gems and monsters. Upgrade your tools at the forge |
 | 💬 **Make friends** | 8 villagers with their own lives. Talk, give gifts, and unlock 30 heart scenes with choices that matter |
 | 🏮 **Follow the story** | A prologue, 5 chapters and a finale, told in cutscenes |
-| 🧭 **Get help** | A guided tutorial, plus villagers who give hints about your current task |
+| 📅 **Plan your seasons** | Calendar with birthdays and festivals. Villagers give hints when you're stuck |
 | 🔨 **Craft and cook** | Sprinklers, chests, scarecrows, preserves jars, and meals cooked at your stove |
 | 🤝 **Play together** | Online co-op for up to 4 friends on one farm |
-| ☁ **Cloud saves** | Sign in with Google or email to back up your farm and continue on another phone |
-| 🦊 **Be yourself** | Play as a human or one of 10 animal-folk kinds |
+| ☁ **Cloud saves** | Sign in with Google or email to back up your farm and continue on another device |
+| 🌅 **A living world** | Sun shadows that move through the day, drifting clouds, rain, snow, fireflies, golden mornings and glowing nights |
 
 <table>
 <tr>
-<td><img src="docs/images/farm.jpg" alt="Your farm"><br><sub>Your farm, with Lumen the spirit at your side</sub></td>
+<td><img src="docs/images/farm.jpg" alt="Your farm"><br><sub>Your farm in the morning sun, with your pet</sub></td>
+<td><img src="docs/images/festival.jpg" alt="Starlight Eve festival"><br><sub>Starlight Eve in the snowy town square</sub></td>
+</tr>
+<tr>
 <td><img src="docs/images/conversation.jpg" alt="Conversation with choices"><br><sub>Heart scenes with dialogue choices</sub></td>
-</tr>
-<tr>
-<td><img src="docs/images/mines.jpg" alt="The Hollow Mines"><br><sub>The Hollow Mines: ore, gems and Mossblobs</sub></td>
-<td><img src="docs/images/night.jpg" alt="The shrine at night"><br><sub>The Spirit Shrine's lanterns glowing at night</sub></td>
-</tr>
-<tr>
 <td><img src="docs/images/title.jpg" alt="Title screen"><br><sub>The town of Mossgrove</sub></td>
-<td><img src="docs/images/animals.jpg" alt="Animals"><br><sub>Your animal pen</sub></td>
+</tr>
+<tr>
+<td><img src="docs/images/mines.jpg" alt="The Hollow Mines"><br><sub>The Hollow Mines</sub></td>
+<td><img src="docs/images/night.jpg" alt="The shrine at night"><br><sub>The Spirit Shrine glowing at night</sub></td>
 </tr>
 </table>
 
@@ -58,75 +61,95 @@ Now Rowan has left her overgrown farm to **you**. With Lumen, a tiny spirit who 
 
 ## 📲 How to install
 
-### Android
-
+### 🤖 Android
 1. Open the [**latest release**](https://github.com/andreagecolea/mossgrove/releases/latest) on your phone and tap **`mossgrove-vX.Y.Z.apk`** to download it.
 2. Open the downloaded file. If Android asks, allow **"Install unknown apps"** for your browser or file manager.
-3. Tap **Install**, then **Open**. Have fun! 🌱
+3. Tap **Install**, then **Open**. 🌱
 
-> **Had version 1.0, 1.1 or 1.2 installed?** Uninstall it once before installing 1.3.0. Those builds were signed differently, so Android won't update them.
-> To keep your farm, first go to **Menu → Options → Copy save code** (or back up to the cloud in **Menu → Online**). After reinstalling, paste the code back in.
+> **Upgrading from 1.0, 1.1 or 1.2?** Those builds were signed differently, so uninstall them once first.
+> To keep your farm, first go to **Menu → Options → Copy save code**, or back up in **Menu → Online**.
+>
+> **From 1.3.0 onwards,** updates install over the old version automatically.
 
-### iPhone / iPad
-
-The iOS app isn't on the App Store yet, so install it with a free sideloading tool:
-
+### 🍎 iPhone / iPad
 1. On a computer, download **`Mossgrove-vX.Y.Z-unsigned.ipa`** from the [latest release](https://github.com/andreagecolea/mossgrove/releases/latest).
 2. Install [**Sideloadly**](https://sideloadly.io) (Windows/Mac) and connect your iPhone with a cable.
 3. Drag the `.ipa` into Sideloadly, enter your Apple ID, and click **Start**.
-4. On the iPhone, open **Settings → General → VPN & Device Management**, tap your Apple ID, and choose **Trust**.
+4. On the iPhone: **Settings → General → VPN & Device Management** → tap your Apple ID → **Trust**.
 5. Open Mossgrove! 🌱
 
-> With a free Apple ID, apps installed this way must be refreshed every 7 days: just run Sideloadly again. Your farm is kept.
+With a free Apple ID, refresh it with Sideloadly every 7 days. Your farm is kept.
+
+### 🪟 Windows 10 / 11
+1. Download **`Mossgrove-Setup-X.Y.Z.exe`** from the [latest release](https://github.com/andreagecolea/mossgrove/releases/latest).
+   * Prefer no install? Get **`Mossgrove-Portable-X.Y.Z.exe`** and just double-click it.
+2. Run it. If Windows shows **"Windows protected your PC"**, click **More info → Run anyway**. The app isn't code-signed yet, which is why Windows asks.
+3. Follow the installer. A **Mossgrove** shortcut appears on your desktop and in the Start menu.
+
+The installed Windows version updates itself.
+
+* **Fullscreen:** press **F11**.
+* **Controls:** keyboard and mouse. The cursor turns into your selected tool over the game world.
 
 ---
 
 ## 🔄 Updates
 
-Updates arrive **automatically**:
+Updates arrive **automatically** on every platform:
 
-* **Most updates** (new content, story and fixes) download quietly in the background. You'll see **"✨ Update ready"**. Tap **Restart now**, or it applies the next time you open the game.
-* **Bigger updates** that need a new app version show a popup with an **⬆ Update now** button.
-* You can also check by hand in **Menu → Options → Check for updates**.
+| Platform | How it updates |
+|---|---|
+| Android / iPhone | Updates download quietly in the background. Tap **✨ Restart now** to apply, or it applies the next time you open the game. |
+| Windows | The new version downloads in the background and installs when you restart the game. |
+| Big updates | You'll see an **⬆ Update now** button. |
 
-Your farm is always kept when you update.
+You can check by hand in **Menu → Options → Check for updates**. If you're offline, the game checks again when you reconnect. **Your farm is always kept.**
 
 ---
 
 ## 🎮 How to play
 
 ### Your first day
-A short tutorial guides you step by step. Follow the banner at the top and the yellow arrow:
+A story intro and a short tutorial guide you. Follow the banner at the top and the yellow arrow:
 
 1. Walk outside and meet Mayor Oakley.
-2. **Till** soil with the Hoe, **plant** Radish Seeds, and **water** them with the Watering Can.
+2. **Till** soil with the Hoe, **plant** Radish Seeds, and **water** them.
 3. Clear weeds (Scythe), rocks (Pickaxe) and branches (Axe).
 4. Visit the **Spirit Shrine** beside your house to meet Lumen.
-5. Put something in the **Shipping Bin**. Items in it are sold overnight.
-6. Walk east into town, say hello to a villager, and read the **Request Board**.
-7. Go home and **sleep** before 2:00 AM.
+5. Put something in the **Shipping Bin**. It sells overnight.
+6. Walk east into town, say hello, and read the **Request Board**.
+7. Go home and **sleep**.
 
 ### Controls
 
 | Action | Phone | Keyboard / mouse |
 |---|---|---|
 | Move | Joystick | WASD / arrow keys |
-| Use tool, plant, eat, gift | **USE** button | Space / left-click |
-| Talk, interact, harvest | **TALK** button | E / right-click |
+| Use tool, plant, eat, gift | **USE** | Space / left-click |
+| Talk, interact, harvest | **TALK** | E / right-click |
 | Choose item | Tap the hotbar | 1–0, or scroll |
-| Menu | ☰ button | Esc / Tab |
+| Menu | ☰ | Esc / Tab |
+| Fullscreen (Windows) | — | F11 |
 
-**Tips:**
-* Hold USE with an upgraded Hoe or Watering Can to charge a bigger area.
-* For fishing: hold USE to cast, then press USE again when **!** appears.
+The game is played in **landscape**. Turn your phone sideways.
 
-### Tips for a happy farm
-* 🌧 Rain waters your crops for you. Sprinklers do it every morning.
-* 💤 Sleep before 2:00 AM, or you'll pass out and lose some gold.
-* 🎁 Gifts count 8× on a villager's birthday. Check the **Social** tab.
-* 🧭 **Stuck? Talk to anyone in town.** Villagers give hints about whatever you're working on: Marlow knows fish, Bramble knows the mines, Juniper knows seeds.
-* 📜 Tap the clock to open the **Journal**. It shows your next story goal, the board request, and goals with rewards.
-* 🏮 Each lantern you light at the shrine makes Lumen stronger. Lumen waters more of your crops every morning.
+### 😴 Sleep, like in Stardew Valley
+* You always wake up at **6:00 AM**.
+* Go to bed **before midnight** to wake up with **full energy**.
+* After midnight you recover less (at 1:00 AM, about 75%).
+* At **2:00 AM** you **collapse** wherever you are. You wake at home with half your energy, and the clinic charges 10% of your gold (max 1,000g).
+
+### 🎣 Fishing
+1. Stand near water and **tap USE** to cast. It aims at the water for you.
+2. When **"❗ TAP NOW!"** appears, tap USE (or anywhere on the screen).
+3. **Hold** to lift the green bar and keep the fish inside it until the meter fills.
+
+### Tips
+* 🌧 Rain waters your crops. Sprinklers water them every morning.
+* 🎁 Gifts count 8× on a villager's birthday. Check the **📅 Calendar**.
+* 🧭 **Stuck? Talk to anyone in town.** Villagers give hints about whatever you're working on.
+* 🎃 Save your best crop for the **Harvest Fair** (Fall 16). Bigger crops win bigger prizes.
+* 🏮 Every lantern you light at the shrine makes Lumen stronger.
 
 ---
 
@@ -134,21 +157,23 @@ A short tutorial guides you step by step. Follow the banner at the top and the y
 
 | Feature | How |
 |---|---|
-| ☁ **Cloud backup** | Menu → Online → sign in with Google or any email. Your farm backs up every night. On a new phone, choose **Restore from cloud** on the title screen. |
-| 🤝 **Co-op** | Host: Menu → Online → **Open my farm**, then share the 5-letter code. Friends tap **Join a friend** on the title screen. |
-| 📴 **Offline** | Everything except online features works offline. Your farm saves on your phone and backs up to the cloud when you're back online. A 📴 badge shows when you're offline. |
+| ☁ **Cloud backup** | Menu → Online → sign in with Google or any email. Backs up every night. On a new device, choose **Restore from cloud**. |
+| 🤝 **Co-op** | Host: Menu → Online → **Open my farm**, then share the 5-letter code. Friends tap **Join a friend**. |
+| 📴 **Offline** | Everything except online features works offline. Saves happen on your device every minute and back up when you reconnect. |
 
 ---
 
 ## ❓ FAQ
 
-**"App not installed" on Android?** You probably have an older Mossgrove (1.0–1.2) installed. Back up your save code, uninstall the old version, then install again.
+**"App not installed" on Android?** You probably have Mossgrove 1.0–1.2. Copy your save code, uninstall the old version, then install again.
 
-**Is my farm safe if I lose internet?** Yes. The game saves on your phone first, every night and every minute. Cloud backup is extra.
+**Windows says "Windows protected your PC"?** Click **More info → Run anyway**. It appears because the app isn't code-signed yet.
 
-**Does co-op need everyone online?** Yes, co-op is real-time. If a guest's connection drops for more than 30 seconds, they return to their own farm with everything in their bag saved.
+**Google sign-in on Windows says the app may not be secure?** Google sometimes blocks sign-in inside desktop apps. Use **email + password** instead; it's the same cloud save.
 
-**Is the game free?** Yes. There are no ads and no purchases.
+**Is my farm safe if I lose internet?** Yes. The game saves on your device first, every minute and every night.
+
+**Is the game free?** Yes. No ads, no purchases.
 
 ---
 
