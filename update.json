@@ -1,14 +1,17 @@
 {
-  "version": "1.4.4",
+  "version": "1.4.5",
   "minNative": "1.4.0",
   "minNativeAndroid": "1.4.2",
   "minNativeIos": "1.4.0",
-  "name": "Mossgrove v1.4.4",
-  "notes": "## What's new in Mossgrove 1.4.4\n\n- **Cloud saves:** fixed \"Permission denied\" when restoring your farm from the cloud.\n- Fixed the title screen staying on top of your farm after signing in with Google and loading your cloud farm.\n- Direct download links: the Android, iPhone and Windows buttons on the download page now download the file right away.\n",
-  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.4/mossgrove-web-1.4.4.zip",
-  "checksum": "448fb96bb280c0d3417b3cde2aeb6882a7490cdabedceff17b3692fa83782198",
-  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.4/mossgrove-v1.4.4.apk",
-  "androidSha256": "d56a22b96fc08a2fa5d0a92e96a88911d05c5694751a29c0653f3aa3af7a3ff5",
-  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.4",
-  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.4"
+  "minNativeDesktop": "1.4.5",
+  "name": "Mossgrove v1.4.5",
+  "notes": "## What's new in Mossgrove 1.4.5\n\n- **Windows app updates itself inside the game,** like the phone apps: new versions download in the background and apply with one click, with no new installer to run. This works in both the installed and the portable .exe.\n- **Windows app remembers you:** your Google/email sign-in and your farm now stay saved between launches.\n- The Online menu waits for your remembered account instead of asking you to sign in again.\n- Includes the 1.4.4 fixes: cloud restore works again, and the title screen closes properly after loading a cloud farm.\n",
+  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.5/mossgrove-web-1.4.5.zip",
+  "checksum": "bbd843702d226ddae2d37ac3af55085d423e555aefc717f4837af2d3168a15ad",
+  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.5/mossgrove-v1.4.5.apk",
+  "androidSha256": "c3c402cc86bc806b45d0bc31fb3820ee587e4afc7ff08aa15319894def8a115d",
+  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.5/Mossgrove-Portable-1.4.5.exe",
+  "windowsPortableSha256": "38bf9413e7a4357ebc1db135ce91206afda41c9f46ae1f4b7f270a49e047e364",
+  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.5",
+  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.5"
 }
