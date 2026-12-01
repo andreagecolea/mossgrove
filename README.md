@@ -102,7 +102,7 @@ Updates arrive **automatically** on every platform:
 | Platform | How it updates |
 |---|---|
 | Android / iPhone | Updates download quietly in the background. Tap **✨ Restart now** to apply, or it applies the next time you open the game. |
-| Windows | The new version downloads in the background and installs when you restart the game. |
+| Windows (.exe) | Same as the phones: updates download inside the game. Click **✨ Restart now** to apply, or it applies the next time you open the game. Works for both the installer and the portable version. |
 | Big updates | You'll see an **⬆ Update now** button. |
 
 You can check by hand in **Menu → Options → Check for updates**. If you're offline, the game checks again when you reconnect. **Your farm is always kept.**
