@@ -1,14 +1,14 @@
 {
-  "version": "1.4.2",
+  "version": "1.4.3",
   "minNative": "1.4.0",
   "minNativeAndroid": "1.4.2",
   "minNativeIos": "1.4.0",
-  "name": "Mossgrove v1.4.2",
-  "notes": "## What's new in Mossgrove 1.4.2\n\n- **New Google sign-in:** tap **Sign in with Google** and Google opens in your browser. Pick your account and you come straight back to the game, signed in. It works the same on Android, iPhone and Windows.\n- **Automatic cloud backup while you play:** your farm now backs up every few minutes whenever something changes, not just at night. If you sign in on a new device and your account has a newer farm, the game offers to load it.\n- Android installs this update right inside the game.\n",
-  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.2/mossgrove-web-1.4.2.zip",
-  "checksum": "e6734221be2c87542b780ef84cb006e7ae348e4ddecbaaf2521b47d81a67c550",
-  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.2/mossgrove-v1.4.2.apk",
-  "androidSha256": "b1e976b84ffbb1e3db8987ba67c6e0aa52ed767227c0a0244505ed513fc45dea",
-  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.2",
-  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.2"
+  "name": "Mossgrove v1.4.3",
+  "notes": "## What's new in Mossgrove 1.4.3\n\n- **Windows app:** fixed a start-up problem where the game window could stay blank on some PCs (for example with certain antivirus or VPN software).\n- Behind the scenes: faster, more reliable builds.\n",
+  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.3/mossgrove-web-1.4.3.zip",
+  "checksum": "0860914c1976bc3b2e35e014058ffcab6e78dc5b6f67914398015e069a8d722b",
+  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.4.3/mossgrove-v1.4.3.apk",
+  "androidSha256": "798956dc22e439741834c716dfaea77a66f4ef567d3b726d8d33aa8ba804bd3b",
+  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.3",
+  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.4.3"
 }
