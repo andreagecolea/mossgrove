@@ -1,17 +1,17 @@
 {
-  "version": "1.5.3",
+  "version": "1.5.4",
   "minNative": "1.4.0",
   "minNativeAndroid": "1.4.2",
   "minNativeIos": "1.4.0",
   "minNativeDesktop": "1.4.5",
-  "name": "Mossgrove v1.5.3",
-  "notes": "## What's new in Mossgrove 1.5.3\n\n- Animal friendship and quality products.\n- Sort button in your bag.\n- Easier to find the way down in the mines.\n- A few surprises to discover.\n",
-  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.3/mossgrove-web-1.5.3.zip",
-  "checksum": "cec56ded422f14581d2e0cde66cae193f1d38feb294eecdb63bfcc626279cfee",
-  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.3/mossgrove-v1.5.3.apk",
-  "androidSha256": "cf4025dd2c7b8c2167ede66827c5152d6ecd8b3d9700b6797cead13472765520",
-  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.3/Mossgrove-Portable-1.5.3.exe",
-  "windowsPortableSha256": "9716324c8ea1c1049187eb46fdfdaf6488d0b478818c22e2d2b15ef967d0e8a6",
-  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.3",
-  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.3"
+  "name": "Mossgrove v1.5.4",
+  "notes": "## What's new in Mossgrove 1.5.4\n\n- Security and stability improvements.\n",
+  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.4/mossgrove-web-1.5.4.zip",
+  "checksum": "3739404ebe10cd9d8f09cbb96682749fdd8ab22edff4d5e4aa16f0073bba3b5a",
+  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.4/mossgrove-v1.5.4.apk",
+  "androidSha256": "aec10f79c7d415cd10125634d645c18cbd2614cc9287f9614c3ef86e3e248557",
+  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.4/Mossgrove-Portable-1.5.4.exe",
+  "windowsPortableSha256": "57dd83709c39baa9731f66b19f7a7c06664642976df9f1a68b7581855e9fcf2c",
+  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.4",
+  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.4"
 }
