@@ -1,17 +1,17 @@
 {
-  "version": "1.5.2",
+  "version": "1.5.3",
   "minNative": "1.4.0",
   "minNativeAndroid": "1.4.2",
   "minNativeIos": "1.4.0",
   "minNativeDesktop": "1.4.5",
-  "name": "Mossgrove v1.5.2",
-  "notes": "## What's new in Mossgrove 1.5.2\n\n- Faster update detection.\n- Minor improvements.\n",
-  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.2/mossgrove-web-1.5.2.zip",
-  "checksum": "73ba1197684baef4bee77eff5954b2a0000f34ed81237d445166bd45e038b630",
-  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.2/mossgrove-v1.5.2.apk",
-  "androidSha256": "cffda3170e6e6d6e7f4e813bfdb8ff3c75b7f1ebc019518a801499fe6addc920",
-  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.2/Mossgrove-Portable-1.5.2.exe",
-  "windowsPortableSha256": "da0965a58bd29d15976d884c2b0c8269d18b36b52b8984089224be2eff338f2e",
-  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.2",
-  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.2"
+  "name": "Mossgrove v1.5.3",
+  "notes": "## What's new in Mossgrove 1.5.3\n\n- Animal friendship and quality products.\n- Sort button in your bag.\n- Easier to find the way down in the mines.\n- A few surprises to discover.\n",
+  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.3/mossgrove-web-1.5.3.zip",
+  "checksum": "cec56ded422f14581d2e0cde66cae193f1d38feb294eecdb63bfcc626279cfee",
+  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.3/mossgrove-v1.5.3.apk",
+  "androidSha256": "cf4025dd2c7b8c2167ede66827c5152d6ecd8b3d9700b6797cead13472765520",
+  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.3/Mossgrove-Portable-1.5.3.exe",
+  "windowsPortableSha256": "9716324c8ea1c1049187eb46fdfdaf6488d0b478818c22e2d2b15ef967d0e8a6",
+  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.3",
+  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.3"
 }
