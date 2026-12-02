@@ -1,17 +1,17 @@
 {
-  "version": "1.5.4",
+  "version": "1.5.5",
   "minNative": "1.4.0",
   "minNativeAndroid": "1.4.2",
   "minNativeIos": "1.4.0",
   "minNativeDesktop": "1.4.5",
-  "name": "Mossgrove v1.5.4",
-  "notes": "## What's new in Mossgrove 1.5.4\n\n- Security and stability improvements.\n",
-  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.4/mossgrove-web-1.5.4.zip",
-  "checksum": "3739404ebe10cd9d8f09cbb96682749fdd8ab22edff4d5e4aa16f0073bba3b5a",
-  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.4/mossgrove-v1.5.4.apk",
-  "androidSha256": "aec10f79c7d415cd10125634d645c18cbd2614cc9287f9614c3ef86e3e248557",
-  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.4/Mossgrove-Portable-1.5.4.exe",
-  "windowsPortableSha256": "57dd83709c39baa9731f66b19f7a7c06664642976df9f1a68b7581855e9fcf2c",
-  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.4",
-  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.4"
+  "name": "Mossgrove v1.5.5",
+  "notes": "## What's new in Mossgrove 1.5.5\n\n- Clearer, easier-to-read text and numbers.\n- Grass Seeds at Clover's Ranch: grow pasture for your animals.\n- Hay you cut goes straight to the feeder.\n",
+  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.5/mossgrove-web-1.5.5.zip",
+  "checksum": "4315743ab772e5caa7c762562b3c02c983d4e142854a9fb90ade2e566b41d6f1",
+  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.5/mossgrove-v1.5.5.apk",
+  "androidSha256": "23e4eb724e7f28beeb67b53106a4c7bd34e8067867f1c9bdaee0512c03ca6e69",
+  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.5/Mossgrove-Portable-1.5.5.exe",
+  "windowsPortableSha256": "4283be552e9b63da908d1844aa96dbd4f78438d77321a1c5af1adfa4689b1279",
+  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.5",
+  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.5"
 }
