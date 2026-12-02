@@ -1,17 +1,17 @@
 {
-  "version": "1.5.0",
+  "version": "1.5.1",
   "minNative": "1.4.0",
   "minNativeAndroid": "1.4.2",
   "minNativeIos": "1.4.0",
   "minNativeDesktop": "1.4.5",
-  "name": "Mossgrove v1.5.0",
-  "notes": "## What's new in Mossgrove 1.5.0\n\n**Farm animals**\n- **Chicken Coop and Barn:** your farm now has a coop for chickens and a barn for cows, sheep and a horse, with a fenced pen in front. Animals graze in the pen on sunny days and go back inside in the evening, in bad weather and in winter.\n- **Horse:** buy one at Clover's Ranch and ride it. You move much faster outdoors. Press TALK (E) to get on or off. It waits where you leave it and goes back to the barn each night.\n- **Eggs and incubator:** hens lay eggs on the coop floor every morning. Put an egg in the coop's incubator and a chick hatches in 3 days.\n- **Calves and lambs:** happy, well-fed cows and sheep can have a baby. You get to name it, and it grows up in a few days.\n- **Artisan goods:** the Mayo Churn (egg to mayonnaise), Cheese Press (milk to cheese) and Loom (wool to cloth) can be crafted or bought at Clover's Ranch. New recipes: Omelet, Sweet Custard, Cheese Toast and the Cozy Quilt. All of them can be shipped.\n- Clover's Ranch shows how much room is left in your coop and barn.\n\n**Inventory and shipping**\n- Tapping an item in your bag only shows its details. Hold and drag an item to move it, swap it or stack it.\n- Shipping asks how many to ship (1, half, all, or any amount) instead of shipping the whole stack.\n- New Split button, and Trash now asks how many to throw away.\n\n**Save slots**\n- Three save slots alongside the automatic save (Options > Save slots). Save a copy of today and load it later to return to that day. Slots can also be loaded from the title screen.\n\n**Fixes and polish**\n- Fixed the player disappearing in the mines when the game autosaved on a deep floor.\n- The camera now follows smoothly, with no shaking.\n- Your pet follows calmly instead of jittering back and forth.\n- Graphics: softer shading around buildings, trees and fences, light and shade across the fields, deeper-looking water, raised grass edges, grass that sways in the wind and bends as you walk through it, idle breathing for animals, pollen in spring, falling leaves in autumn and fireflies on summer nights.\n",
-  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.0/mossgrove-web-1.5.0.zip",
-  "checksum": "3e38db39537c4c7758dc2e10fc6e75ebad812e5f62384c27d9b9bca2cd76bed0",
-  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.0/mossgrove-v1.5.0.apk",
-  "androidSha256": "d362a67f308a46cbc8691f5124b032c522a91cf8366e8a7d9ed22dacd660c369",
-  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.0/Mossgrove-Portable-1.5.0.exe",
-  "windowsPortableSha256": "2349d92abade19b4dd84c74e1ad93b75c759440b8a683dce13d65a6581a54952",
-  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.0",
-  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.0"
+  "name": "Mossgrove v1.5.1",
+  "notes": "## What's new in Mossgrove 1.5.1\n\n- Bug fixes and stability improvements.\n",
+  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.1/mossgrove-web-1.5.1.zip",
+  "checksum": "8d3a24ebf9ee83133ee9ce66194e928920618dd55cbf103204bd5d1a90a5e6ab",
+  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.1/mossgrove-v1.5.1.apk",
+  "androidSha256": "552ebf888738c7370377141994826bbfc798244b42208d7dd72c41028580e849",
+  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.1/Mossgrove-Portable-1.5.1.exe",
+  "windowsPortableSha256": "775739ae3f4662461761655adf4b68f7bd8dab7a67101f8bc721656ffaec7c64",
+  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.1",
+  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.1"
 }
