@@ -1,17 +1,17 @@
 {
-  "version": "1.5.1",
+  "version": "1.5.2",
   "minNative": "1.4.0",
   "minNativeAndroid": "1.4.2",
   "minNativeIos": "1.4.0",
   "minNativeDesktop": "1.4.5",
-  "name": "Mossgrove v1.5.1",
-  "notes": "## What's new in Mossgrove 1.5.1\n\n- Bug fixes and stability improvements.\n",
-  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.1/mossgrove-web-1.5.1.zip",
-  "checksum": "8d3a24ebf9ee83133ee9ce66194e928920618dd55cbf103204bd5d1a90a5e6ab",
-  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.1/mossgrove-v1.5.1.apk",
-  "androidSha256": "552ebf888738c7370377141994826bbfc798244b42208d7dd72c41028580e849",
-  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.1/Mossgrove-Portable-1.5.1.exe",
-  "windowsPortableSha256": "775739ae3f4662461761655adf4b68f7bd8dab7a67101f8bc721656ffaec7c64",
-  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.1",
-  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.1"
+  "name": "Mossgrove v1.5.2",
+  "notes": "## What's new in Mossgrove 1.5.2\n\n- Faster update detection.\n- Minor improvements.\n",
+  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.2/mossgrove-web-1.5.2.zip",
+  "checksum": "73ba1197684baef4bee77eff5954b2a0000f34ed81237d445166bd45e038b630",
+  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.2/mossgrove-v1.5.2.apk",
+  "androidSha256": "cffda3170e6e6d6e7f4e813bfdb8ff3c75b7f1ebc019518a801499fe6addc920",
+  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.2/Mossgrove-Portable-1.5.2.exe",
+  "windowsPortableSha256": "da0965a58bd29d15976d884c2b0c8269d18b36b52b8984089224be2eff338f2e",
+  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.2",
+  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.2"
 }
