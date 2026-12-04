@@ -1,17 +1,17 @@
 {
-  "version": "1.5.5",
+  "version": "1.6.0",
   "minNative": "1.4.0",
   "minNativeAndroid": "1.4.2",
   "minNativeIos": "1.4.0",
   "minNativeDesktop": "1.4.5",
-  "name": "Mossgrove v1.5.5",
-  "notes": "## What's new in Mossgrove 1.5.5\n\n- Clearer, easier-to-read text and numbers.\n- Grass Seeds at Clover's Ranch: grow pasture for your animals.\n- Hay you cut goes straight to the feeder.\n",
-  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.5/mossgrove-web-1.5.5.zip",
-  "checksum": "4315743ab772e5caa7c762562b3c02c983d4e142854a9fb90ade2e566b41d6f1",
-  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.5/mossgrove-v1.5.5.apk",
-  "androidSha256": "23e4eb724e7f28beeb67b53106a4c7bd34e8067867f1c9bdaee0512c03ca6e69",
-  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.5.5/Mossgrove-Portable-1.5.5.exe",
-  "windowsPortableSha256": "4283be552e9b63da908d1844aa96dbd4f78438d77321a1c5af1adfa4689b1279",
-  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.5",
-  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.5.5"
+  "name": "Mossgrove v1.6.0",
+  "notes": "## What's new in Mossgrove 1.6.0\n\n- Whisperwood Forest: a new place to explore, north-west of town.\n- Hold a hotbar item for 3 seconds to drop it.\n- Bug fixes and smoother touch controls.\n",
+  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.6.0/mossgrove-web-1.6.0.zip",
+  "checksum": "e40b862686ce7328020803569afe38f1d55d6f07b0579eb630ef5d17f461fe92",
+  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.6.0/mossgrove-v1.6.0.apk",
+  "androidSha256": "d87ca8e6f0fa2b0af82f051714baf7e3af6d0f3f9ea7751c8c15119e5283a2ee",
+  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.6.0/Mossgrove-Portable-1.6.0.exe",
+  "windowsPortableSha256": "6864a7231ea03d13e8c536060a2db9186d87037019345db712f4c34f4c54bee1",
+  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.6.0",
+  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.6.0"
 }
