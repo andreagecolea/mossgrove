@@ -1,17 +1,17 @@
 {
-  "version": "1.7.1",
+  "version": "1.7.2",
   "minNative": "1.4.0",
   "minNativeAndroid": "1.4.2",
   "minNativeIos": "1.4.0",
   "minNativeDesktop": "1.4.5",
-  "name": "Mossgrove v1.7.1",
-  "notes": "## What's new in Mossgrove 1.7.1\n\n- Newborn animals can be named again.\n- Pet your horse each day. More hearts, faster rides.\n",
-  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.7.1/mossgrove-web-1.7.1.zip",
-  "checksum": "d11416ba4399a0fc951b1e29cea36db52ee48962bd4f99e80bd3651dc89c499d",
-  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.7.1/mossgrove-v1.7.1.apk",
-  "androidSha256": "619c0ec28931a2ae38efdb4346090d5722acb0f01ba5320a2b0e2c2a008d923e",
-  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.7.1/Mossgrove-Portable-1.7.1.exe",
-  "windowsPortableSha256": "ad38f729a4633fdaf6353e5a56af583c6b050074d5dd8703422cdf4f88ab7735",
-  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.7.1",
-  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.7.1"
+  "name": "Mossgrove v1.7.2",
+  "notes": "## What's new in Mossgrove 1.7.2\n\n- Clover can now build a bigger coop and barn.\n- Reshape your farm with Grass Turf and Dirt Patches.\n",
+  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.7.2/mossgrove-web-1.7.2.zip",
+  "checksum": "1401efcabc4fa6b273b1a57efdb7d29454ff5cfd87665d5879ca90cc96ee2d8e",
+  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.7.2/mossgrove-v1.7.2.apk",
+  "androidSha256": "50ed05030ae778923e64163ce52d10ac876e72c580af0a15164f93af6501d3df",
+  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.7.2/Mossgrove-Portable-1.7.2.exe",
+  "windowsPortableSha256": "4880a8ef3760f1fe31401ea279f44efef76c2a56a1449a4870324b359a83fe8d",
+  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.7.2",
+  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.7.2"
 }
