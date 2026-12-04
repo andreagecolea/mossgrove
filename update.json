@@ -1,17 +1,17 @@
 {
-  "version": "1.6.1",
+  "version": "1.7.0",
   "minNative": "1.4.0",
   "minNativeAndroid": "1.4.2",
   "minNativeIos": "1.4.0",
   "minNativeDesktop": "1.4.5",
-  "name": "Mossgrove v1.6.1",
-  "notes": "## What's new in Mossgrove 1.6.1\n\n- Harvested crops now sometimes give you seeds back.\n- Dropping an item is quicker: just hold it a moment.\n",
-  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.6.1/mossgrove-web-1.6.1.zip",
-  "checksum": "766d66dc1cba31e05b65e7ca7aef23f491f26fded219cfdc4f86158ea0eed121",
-  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.6.1/mossgrove-v1.6.1.apk",
-  "androidSha256": "171b0fd75092c95afaa020525448c50ca382d2ffba6a1b0eeff6d298d6ea1546",
-  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.6.1/Mossgrove-Portable-1.6.1.exe",
-  "windowsPortableSha256": "b5734d4f49d0c3c9b27c70d02c313dae57c72debf55387f999a53eb289b90c57",
-  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.6.1",
-  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.6.1"
+  "name": "Mossgrove v1.7.0",
+  "notes": "## What's new in Mossgrove 1.7.0\n\n- The Market is open: run your own farm stand.\n- Crops can now have stars. Try fertilizer.\n- Eat more than one at a time, and see the health food gives.\n- Bigger bags, chest amounts, and a few fixes.\n",
+  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.7.0/mossgrove-web-1.7.0.zip",
+  "checksum": "1a42d3dfe4557da47769d497b5f437cf42b82e2fc0b1c006932b8de1c7641ab5",
+  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.7.0/mossgrove-v1.7.0.apk",
+  "androidSha256": "f7d005075344365988ab94b5c69112538b52e68e7dfab8e1984cc2ce10b428ed",
+  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.7.0/Mossgrove-Portable-1.7.0.exe",
+  "windowsPortableSha256": "aed3285590b6963792dae52210860f2c7da6a4a7c38c6c6d7e2407e059d2de95",
+  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.7.0",
+  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.7.0"
 }
