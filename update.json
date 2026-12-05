@@ -1,17 +1,17 @@
 {
-  "version": "1.8.2",
+  "version": "1.8.3",
   "minNative": "1.4.0",
   "minNativeAndroid": "1.4.2",
   "minNativeIos": "1.4.0",
   "minNativeDesktop": "1.4.5",
-  "name": "Mossgrove v1.8.2",
-  "notes": "## What's new in Mossgrove 1.8.2\n\n- A map, plus a mini-map in the corner.\n- Co-op is fully shared: farm, town, forest and mines.\n- Ride together, call your horse with a whistle, and let your pet help harvest.\n- Berry bushes in Whisperwood and a craftable Shipping Box.\n",
-  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.8.2/mossgrove-web-1.8.2.zip",
-  "checksum": "c368c18d770ecd92086b774e7140970d6bd9e6a47a5b964d8e93cb2ee8a0544d",
-  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.8.2/mossgrove-v1.8.2.apk",
-  "androidSha256": "36de214350d9a633643a352bda075494a1102a2bd2d67747163102bf9f755e21",
-  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.8.2/Mossgrove-Portable-1.8.2.exe",
-  "windowsPortableSha256": "c52c3e8402d6387c8e0eefb2b7651d60f2e96d7ca6cdefd93da78e4fb2a9714b",
-  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.8.2",
-  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.8.2"
+  "name": "Mossgrove v1.8.3",
+  "notes": "## What's new in Mossgrove 1.8.3\n\n- \"Update now\" no longer brings the update popup back again and again.\n",
+  "web": "https://github.com/andreagecolea/mossgrove/releases/download/v1.8.3/mossgrove-web-1.8.3.zip",
+  "checksum": "5654673685fd760df7c02e0eb3797e0da597df78855a675655f4eb90b88f9b0f",
+  "android": "https://github.com/andreagecolea/mossgrove/releases/download/v1.8.3/mossgrove-v1.8.3.apk",
+  "androidSha256": "5429b1258008f2ae13a3a362512b44538ee393b41b8244dea049d543f1099bcb",
+  "windowsPortable": "https://github.com/andreagecolea/mossgrove/releases/download/v1.8.3/Mossgrove-Portable-1.8.3.exe",
+  "windowsPortableSha256": "b168dac1343219c154fb0925220b27a1bb3a9cc0c6ce1832dd95062a6281c467",
+  "ios": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.8.3",
+  "page": "https://github.com/andreagecolea/mossgrove/releases/tag/v1.8.3"
 }
